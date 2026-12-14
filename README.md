@@ -21,14 +21,14 @@
 Instead of stopping at noisy static alerts, Orca combines **code level analysis**, **isolated local Docker sandbox verification**, **modular OWASP ASVS skill packs**, and **live human-in-the-loop steering** so every confirmed finding is backed by concrete runtime proof rather than guesswork.
 
 > **Design & Philosophy Credits**
-> - **Workbench UI & Visual Ergonomics:** Inspired by **Vigolium** warm high-contrast dark workbench typography, dense live telemetry, and keyboard friendly inspection workflows.
+> - **Workbench UI & Visual Ergonomics:** Inspired by **Vigolium** warm high contrast dark workbench typography, dense live telemetry, and keyboard friendly inspection workflows.
 > - **Autonomous Verification Mindset:** Inspired by **Artex** moving beyond static pattern matching toward hypothesis driven, sandbox verified white box auditing.
 
 ---
 
 ## Why Orca?
 
-Most security tools force a tradeoff between **shallow static scanners** (fast, high false-positive rate) and **cloud-only AI platforms** (requiring you to upload proprietary source code to external infrastructure).
+Most security tools force a tradeoff between **shallow static scanners** (fast, high false positive rate) and **cloud-only AI platforms** (requiring you to upload proprietary source code to external infrastructure).
 
 Orca is engineered around four core principles:
 
