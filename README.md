@@ -28,7 +28,7 @@ Instead of stopping at noisy static alerts, Orca combines **code level analysis*
 
 ## Why Orca?
 
-Most security tools force a tradeoff between **shallow static scanners** (fast, high false positive rate) and **cloud-only AI platforms** (requiring you to upload proprietary source code to external infrastructure).
+Most security tools force a tradeoff between **shallow static scanners** (fast, high false positive rate) and **cloud only AI platforms** (requiring you to upload proprietary source code to external infrastructure).
 
 Orca is engineered around four core principles:
 
