@@ -1,4 +1,4 @@
-<h1 align="center">🐋 ORCA</h1>
+<h1 align="center">🫍 ORCA</h1>
 
 <p align="center">
   <strong>Local First Autonomous White Box Security Auditor</strong><br>
@@ -45,7 +45,7 @@ Orca is engineered around four core principles:
 
 ## High Level Comparison
 
-| Capability | Static Scanners SAST | Vigolium / Artex Class Workbenches | **🐋 Orca (SNR Labs)** |
+| Capability | Static Scanners SAST | Vigolium / Artex Class Workbenches | **🫍 Orca (SNR Labs)** |
 | :--- | :---: | :---: | :---: |
 | **Desktop Workbench UI** | CLI / Web only | Focused workbench UI *(inspiration for Orca's UI)* | Native cross platform desktop app (**macOS & Windows**) |
 | **Autonomous White Box Verification** | Static rules only | Hypothesis driven AI auditing *(inspiration for Orca's flow)* | Multi stage triage + isolated local Docker verification |
