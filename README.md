@@ -28,7 +28,7 @@ Instead of stopping at noisy static alerts, Orca combines **code level analysis*
 
 ## Why Orca?
 
-Most security tools force a tradeoff between **shallow static scanners** (fast, high false positive rate) and **cloud only AI platforms** (requiring you to upload proprietary source code to external infrastructure).
+Most security tools force a tradeoff between **shallow static scanners** fast, high false positive rate and **cloud only AI platforms** requiring you to upload proprietary source code to external infrastructure.
 
 Orca is engineered around four core principles:
 
@@ -39,13 +39,13 @@ Orca is engineered around four core principles:
 3. **Human-in-the-Loop Live Steering**
    Security engineers stay in control. You can inspect live HTTP traffic, guide active verification workers in real time via **Operator Chat**, inject custom targets mid audit, or hold the sandbox for deeper follow up investigation.
 4. **Built for Real World Engineering & Consulting Teams**
-   Import targets from **GitHub**, **any Git URL** (GitLab, Bitbucket, Gitea, self hosted Git), **Local Folders**, or **`.zip` source archives**, and export structured Markdown, HTML, or PDF reports.
+   Import targets from **GitHub**, **any Git URL** GitLab, Bitbucket, Gitea, self hosted Git, **Local Folders**, or **`.zip` source archives**, and export structured Markdown, HTML, or PDF reports.
 
 ---
 
 ## High Level Comparison
 
-| Capability | Static Scanners (SAST) | Vigolium / Artex Class Workbenches | **🐋 Orca (SNR Labs)** |
+| Capability | Static Scanners SAST | Vigolium / Artex Class Workbenches | **🐋 Orca (SNR Labs)** |
 | :--- | :---: | :---: | :---: |
 | **Desktop Workbench UI** | CLI / Web only | Focused workbench UI *(inspiration for Orca's UI)* | Native cross platform desktop app (**macOS & Windows**) |
 | **Autonomous White Box Verification** | Static rules only | Hypothesis driven AI auditing *(inspiration for Orca's flow)* | Multi stage triage + isolated local Docker verification |
@@ -59,10 +59,10 @@ Orca is engineered around four core principles:
 
 ## Key Capabilities
 
-- **Multi Stack Coverage** Supports modern and legacy web stacks including Laravel/PHP, Next.js/React, Node.js/TypeScript, Go, Rust, Python (Django/FastAPI), Java Spring Boot, ASP.NET Core, and Ruby on Rails.
-- **Modular OWASP ASVS Skill Registry** Powered by [orca-pro-skills](https://github.com/SNR-Labs/orca-pro-skills): **12 Core** baseline skills and **100 Pro** advanced verification packs covering Business Logic, Enterprise SaaS, Multi Tenant Isolation, Auth/SSO/JWT, API/GraphQL/gRPC, Cloud/Runtime Secret Hygiene, and Framework Internals.
-- **Interactive Live Audit Workbench** Real time transcript, HTTP request/response inspector, attack surface map, container logs, and live **Operator Chat**.
-- **Cross Platform Desktop Experience** Native dark mode desktop builds for **macOS** and **Windows** (with native Docker Desktop or lightweight WSL2 Docker Engine support).
+- **Multi Stack Coverage** Supports modern and legacy web stacks including Laravel, PHP, Next.js, React, Node.js, TypeScript, Go, Rust, Python Django, FastAPI, Java Spring Boot, ASP.NET Core, and Ruby on Rails.
+- **Modular OWASP ASVS Skill Registry** Powered by [orca-pro-skills](https://github.com/SNR-Labs/orca-pro-skills): **12 Core** baseline skills and **100 Pro** advanced verification packs covering Business Logic, Enterprise SaaS, Multi Tenant Isolation, Auth, SSO, JWT, API, GraphQL, gRPC, Cloud Runtime Secret Hygiene, and Framework Internals.
+- **Interactive Live Audit Workbench** Real time transcript, HTTP request & response inspector, attack surface map, container logs, and live **Operator Chat**.
+- **Cross Platform Desktop Experience** Native dark mode desktop builds for **macOS** and **Windows** with native Docker Desktop or lightweight WSL2 Docker Engine support.
 
 ---
 
