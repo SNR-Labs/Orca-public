@@ -16,7 +16,7 @@
 
 ## Overview
 
-**Orca** is a desktop white box security auditing workbench developed by **SNR Labs** for application security engineers, red & blue teams, and professional white box assessment engagements.
+**Orca** is a desktop white box security auditing workbench developed by **SNR Labs** for application security engineers, red/blue teams, and professional white box assessment engagements.
 
 Instead of stopping at noisy static alerts, Orca combines **code level analysis**, **isolated local Docker sandbox verification**, **modular OWASP ASVS skill packs**, and **live human-in-the-loop steering** so every confirmed finding is backed by concrete runtime proof rather than guesswork.
 
