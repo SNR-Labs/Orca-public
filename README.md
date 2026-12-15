@@ -1,8 +1,8 @@
 <h1 align="center">🫍 ORCA</h1>
 
 <p align="center">
-  <strong>Local First Autonomous White Box Security Auditor</strong><br>
-  Built by <a href="https://github.com/SNR-Labs"><strong>SNR Labs</strong></a>
+  <strong>ローカルファースト型 自律ホワイトボックス・セキュリティ監査ツール</strong><br>
+  開発: <a href="https://github.com/SNR-Labs"><strong>SNR Labs</strong></a>
 </p>
 
 <p align="center">
@@ -14,71 +14,71 @@
 
 ---
 
-## Overview
+## 概要 (Overview)
 
-**Orca** is a desktop white box security auditing workbench developed by **SNR Labs** for application security engineers, red/blue teams, and professional white box assessment engagements.
+**Orca** は、アプリケーションセキュリティエンジニア、レッドチーム／ブルーチーム、およびプロフェッショナルなホワイトボックス診断業務向けに **SNR Labs** が開発したデスクトップ型ホワイトボックス・セキュリティ監査ワークベンチです。
 
-Instead of stopping at noisy static alerts, Orca combines **code level analysis**, **isolated local Docker sandbox verification**, **modular OWASP ASVS skill packs**, and **live human-in-the-loop steering** so every confirmed finding is backed by concrete runtime proof rather than guesswork.
+ノイズの多い静的アラートだけで終わるのではなく、**コードレベルの解析**、**隔離されたローカル Docker サンドボックスでの検証**、**モジュール式の OWASP ASVS スキルパック**、そして **リアルタイムの Human-in-the-Loop（人間参加型）ステアリング** を組み合わせることで、推測ではなく具体的なランタイム（実行時）の証跡に基づいた確実な脆弱性検出を実現します。
 
-> **Design & Philosophy Credits**
-> - **Workbench UI & Visual Ergonomics:** Inspired by **Vigolium** warm high contrast dark workbench typography, dense live telemetry, and keyboard friendly inspection workflows.
-> - **Autonomous Verification Mindset:** Inspired by **Artex** moving beyond static pattern matching toward hypothesis driven, sandbox verified white box auditing.
-
----
-
-## Why Orca?
-
-Most security tools force a tradeoff between **shallow static scanners** fast, high false positive rate and **cloud only AI platforms** requiring you to upload proprietary source code to external infrastructure.
-
-Orca is engineered around four core principles:
-
-1. **Local First & Zero Source Upload**
-   Your repositories stay on your own machine. Runtime verification happens strictly inside ephemeral, target locked local Docker sandboxes.
-2. **Evidence Backed Findings, Not Alert Fatigue**
-   Every confirmed finding requires verifiable runtime evidence reducing false positives dramatically before anything reaches your report.
-3. **Human-in-the-Loop Live Steering**
-   Security engineers stay in control. You can inspect live HTTP traffic, guide active verification workers in real time via **Operator Chat**, inject custom targets mid audit, or hold the sandbox for deeper follow up investigation.
-4. **Built for Real World Engineering & Consulting Teams**
-   Import targets from **GitHub**, **any Git URL** GitLab, Bitbucket, Gitea, self hosted Git, **Local Folders**, or **`.zip` source archives**, and export structured Markdown, HTML, or PDF reports.
+> **設計・思想のクレジット**
+> - **ワークベンチ UI と視覚的エルゴノミクス:** **Vigolium** の温かみのある高コントラストなダークワークベンチのタイポグラフィ、高密度なライブテレメトリ、キーボード操作に適した調査ワークフローから着想を得ています。
+> - **自律検証マインドセット:** **Artex** の単なる静的パターンマッチングを超え、仮説駆動型かつサンドボックス検証済みのホワイトボックス監査へと進化させるアプローチから着想を得ています。
 
 ---
 
-## High Level Comparison
+## なぜ Orca なのか？
 
-| Capability | Static Scanners SAST | Vigolium / Artex Class Workbenches | **🫍 Orca (SNR Labs)** |
+従来のセキュリティツールの多くは、**浅い静的スキャナー**（高速だが誤検知率が高い）か、**クラウド専用 AI プラットフォーム**（外部インフラへの独自ソースコードのアップロードが必要）のどちらかを選ぶトレードオフを強いてきました。
+
+Orca は、4つの基本原則に基づいて設計されています：
+
+1. **ローカルファースト＆ソースコードの外部アップロード不要**
+   リポジトリはお使いのマシン内に留まります。ランタイム検証は、ターゲットごとにロックされた一時的なローカル Docker サンドボックス内でのみ厳格に実行されます。
+2. **アラート疲れを防ぐ、証跡（エビデンス）に基づく検出結果**
+   確定したすべての検出結果には検証可能なランタイムの証跡が必須となっており、レポートに出力される前の段階で誤検知（フォールスポジティブ）を劇的に削減します。
+3. **Human-in-the-Loop（人間参加型）のライブステアリング**
+   セキュリティエンジニアが常に主導権を握ることができます。ライブの HTTP トラフィックの検査、**Operator Chat** を通じたアクティブな検証ワーカーへのリアルタイムな指示、監査途中でのカスタムターゲットの追加、さらには詳細な追加調査のためのサンドボックスの一時保持が可能です。
+4. **現場のエンジニアリング＆コンサルティングチームのための設計**
+   **GitHub**、**あらゆる Git URL**（GitLab、Bitbucket、Gitea、セルフホスト Git）、**ローカルフォルダ**、または **`.zip` ソースアーカイブ** からターゲットをインポートでき、構造化された Markdown、HTML、または PDF レポートとしてエクスポートできます。
+
+---
+
+## 機能比較
+
+| 機能・特徴 | 静的スキャナー (SAST) | Vigolium / Artex クラスのワークベンチ | **🫍 Orca (SNR Labs)** |
 | :--- | :---: | :---: | :---: |
-| **Desktop Workbench UI** | CLI / Web only | Focused workbench UI *(inspiration for Orca's UI)* | Native cross platform desktop app (**macOS & Windows**) |
-| **Autonomous White Box Verification** | Static rules only | Hypothesis driven AI auditing *(inspiration for Orca's flow)* | Multi stage triage + isolated local Docker verification |
-| **Live Human-in-the-Loop Steering** | — | Limited / post run | **Real time Operator Chat** (steer active checks, add targets, hold sandbox) |
-| **Modular Skill Registry** | Fixed rule sets | Built in prompts | **112 modular OWASP ASVS packs** (`12 Free Core` + `100 Pro` cloud synced) |
-| **Repository Sources** | Local / CI | GitHub / Local | **GitHub + Universal Git URL (GitLab/Bitbucket/Self Hosted) + Local + `.zip`** |
-| **Source Code Privacy** | Local | Often cloud hosted | **100% local execution** with ephemeral sandbox cleanup |
-| **Proof Driven Reporting** | Raw alerts | Structured findings | Evidence backed findings with HTTP records, remediation diffs, and MD/HTML/PDF export |
+| **デスクトップワークベンチ UI** | CLI / Web のみ | 特化型ワークベンチ UI *（Orca UI の着想元）* | ネイティブ・クロスプラットフォーム・デスクトップアプリ (**macOS & Windows**) |
+| **自律ホワイトボックス検証** | 静的ルールのみ | 仮説駆動型 AI 監査 *（Orca フローの着想元）* | マルチステージ・トリアージ + 隔離されたローカル Docker 検証 |
+| **ライブ Human-in-the-Loop ステアリング** | — | 限定的 / 実行後のみ | **リアルタイム Operator Chat**（チェックの誘導、ターゲット追加、サンドボックス保持） |
+| **モジュール式スキルレジストリ** | 固定ルールセット | 組み込みプロンプト | **112 種類のモジュール式 OWASP ASVS パック**（`12 Core` 無料 + `100 Pro` クラウド同期） |
+| **リポジトリソース** | ローカル / CI | GitHub / ローカル | **GitHub + 汎用 Git URL (GitLab/Bitbucket/セルフホスト) + ローカル + `.zip`** |
+| **ソースコードのプライバシー** | ローカル | クラウドホストが多い | **100% ローカル実行**（一時サンドボックスの自動クリーンアップ付き） |
+| **証跡駆動型レポート** | 生のアラート | 構造化された検出結果 | HTTP 通信記録、修正差分（Diff）、MD/HTML/PDF エクスポートを備えた証跡付きレポート |
 
 ---
 
-## Key Capabilities
+## 主な機能
 
-- **Multi Stack Coverage** Supports modern and legacy web stacks including Laravel, PHP, Next.js, React, Node.js, TypeScript, Go, Rust, Python Django, FastAPI, Java Spring Boot, ASP.NET Core, and Ruby on Rails.
-- **Modular OWASP ASVS Skill Registry** Powered by [orca-pro-skills](https://github.com/SNR-Labs/orca-pro-skills): **12 Core** baseline skills and **100 Pro** advanced verification packs covering Business Logic, Enterprise SaaS, Multi Tenant Isolation, Auth, SSO, JWT, API, GraphQL, gRPC, Cloud Runtime Secret Hygiene, and Framework Internals.
-- **Interactive Live Audit Workbench** Real time transcript, HTTP request & response inspector, attack surface map, container logs, and live **Operator Chat**.
-- **Cross Platform Desktop Experience** Native dark mode desktop builds for **macOS** and **Windows** with native Docker Desktop or lightweight WSL2 Docker Engine support.
+- **マルチスタック対応:** Laravel、PHP、Next.js、React、Node.js、TypeScript、Go、Rust、Python Django、FastAPI、Java Spring Boot、ASP.NET Core、Ruby on Rails など、モダンからレガシーまで幅広い Web スタックをサポート。
+- **モジュール式 OWASP ASVS スキルレジストリ:** [orca-pro-skills](https://github.com/SNR-Labs/orca-pro-skills) を搭載。**12 種類の Core** ベースラインスキルと、ビジネスロジック、エンタープライズ SaaS、マルチテナント分離、認証（Auth）、SSO、JWT、API、GraphQL、gRPC、クラウドランタイムのシークレット衛生管理、フレームワーク内部構造などを網羅する **100 種類の Pro** 高度検証パックを提供。
+- **インタラクティブ・ライブ監査ワークベンチ:** リアルタイムトランスクリプト、HTTP リクエスト＆レスポンスインスペクター、アタックサーフェスマップ、コンテナログ、そしてライブ **Operator Chat** を統合。
+- **クロスプラットフォーム・デスクトップ体験:** ネイティブの Docker Desktop または軽量な WSL2 Docker Engine をサポートする、**macOS** および **Windows** 向けのネイティブ・ダークモード対応デスクトップビルド。
 
 ---
 
-## Availability & Access
+## 提供状況とアクセス
 
-Orca is currently in **private internal rollout** at **SNR Labs** and is used to power our internal security research and white box security assessment engagements.
+Orca は現在、**SNR Labs** にて **社内限定ロールアウト（プライベート展開）** 中であり、社内のセキュリティリサーチおよびホワイトボックス・セキュリティ診断業務の基盤として運用されています。
 
-- **Public Skills Registry:** [SNR-Labs/orca-pro-skills](https://github.com/SNR-Labs/orca-pro-skills)
+- **公開スキルレジストリ:** [SNR-Labs/orca-pro-skills](https://github.com/SNR-Labs/orca-pro-skills)
 - **Organization:** [github.com/SNR-Labs](https://github.com/SNR-Labs)
-- **Inquiries & White Box Security Assessments:** Open an issue in this repository or reach out to the **SNR Labs** team via GitHub.
+- **お問い合わせ・ホワイトボックス診断のご依頼:** このリポジトリで Issue を作成するか、GitHub 経由で **SNR Labs** チームまでご連絡ください。
 
 ---
 
-## Responsible Use
+## 責任ある利用について
 
-Orca is designed strictly for **authorized defensive security auditing, code review, and white box verification** in controlled environments. Users are solely responsible for ensuring they have explicit authorization before auditing any codebase or system.
+Orca は、管理された環境下での**許可された防御的セキュリティ監査、コードレビュー、およびホワイトボックス検証**のみを目的として設計されています。いかなるコードベースやシステムに対しても、監査を実施する前に明示的な許可を得ていることを確認する責任は、すべて利用者本人に帰属します。
 
 ---
 
