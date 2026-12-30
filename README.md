@@ -71,7 +71,6 @@ Orca is built on four core principles:
 Orca is currently in **private internal rollout** at **SNR Labs**, supporting internal security research and white-box security assessment engagements.
 
 - **Website:** [snrlabs.ai.id](https://snrlabs.ai.id/)
-- **Public Skill Registry:** [SNR-Labs/orca-pro-skills](https://github.com/SNR-Labs/orca-pro-skills)
 - **Organization:** [github.com/SNR-Labs](https://github.com/SNR-Labs)
 - **Inquiries & White-Box Assessments:** Open an issue in this repository, reach out via GitHub, or contact us at [contact@snrlabs.ai.id](mailto:contact@snrlabs.ai.id).
 
